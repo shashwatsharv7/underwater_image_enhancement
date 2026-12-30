@@ -1,3 +1,10 @@
 dataset/
 .DS_Store
 .ipynb_checkpoints/
+
+__pycache__/
+*.pyc
+scores.csv
+EUVP/
+*.h5
+.venv/
